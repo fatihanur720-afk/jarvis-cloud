@@ -1,0 +1,6 @@
+flask
+gunicorn
+edge-tts
+SpeechRecognition
+standard-aifc
+audioop-lts
